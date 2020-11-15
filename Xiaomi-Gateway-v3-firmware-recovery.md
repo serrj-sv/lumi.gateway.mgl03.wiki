@@ -21,7 +21,7 @@ Requires minimum soldering skills (no soldering manual is coming soon)
     Important notes on UART:
     * UART adapter MUST be in 3.3V mode. The Gateway board is 5v intolerant.
     * Do not feed VCC from UART to Board. Use external power supply and micro-usb cable
-    * Do NOT touch any other test points, this is NOT NEEDED. 
+    * Do NOT touch any other test points (like TP16, TP17, etc), this is NOT NEEDED. 
 
 1. Run Tera Term
 1. Choose "Serial -> COM port", OK
